@@ -2,6 +2,8 @@
 
 Tool names below are the bare names; your client may prefix them (for example `mcp__memoryplugin__store_memory`).
 
+Use these operations only within the scope authorized in SKILL.md. Searches, bucket lists and exports can disclose client information; a tool being present does not authorize its use.
+
 ## Memories (the notebook)
 
 | Tool | Use for |

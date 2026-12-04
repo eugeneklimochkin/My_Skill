@@ -1,0 +1,4 @@
+interface:
+  display_name: "Сверка платежей по договору"
+  short_description: "Сверка выписки, платежных документов и исполнения"
+  default_prompt: "Примени $reconcile-contract-payments-rf: сверь платежи с исполнением по договору и выдели спорные суммы."
